@@ -2,138 +2,103 @@
 <html lang="th">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="E-Portfolio ของนางสาวนิชาภา จิตอารีรัตน์ นักเรียนชั้นมัธยมศึกษาปีที่ 6 โรงเรียนธัญรัตน์">
-  <meta name="theme-color" content="#fff7fa">
-  <title>Nichapa Jitareerat | E-Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="แฟ้มสะสมผลงานของนิชาภา จิตอารีรัตน์">
+  <title>Nichapa Jitareerat | Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="top-progress" id="progress"></div>
-  <header class="site-header">
-    <nav class="nav wrap" aria-label="เมนูหลัก">
-      <a class="brand" href="#home" aria-label="กลับสู่หน้าแรก"><span class="brand-mark">N</span><span>NICHAPA<span class="brand-dot">.</span></span></a>
-      <button class="menu-toggle" id="menuToggle" aria-label="เปิดเมนู" aria-expanded="false"><span></span><span></span></button>
-      <div class="nav-links" id="navLinks">
-        <a href="#about">เกี่ยวกับฉัน</a>
-        <a href="#education">การศึกษา</a>
-        <a href="#skills">ทักษะ</a>
-        <a href="#works">ผลงาน</a>
-        <a href="#activities">กิจกรรม</a>
-        <a href="#contact" class="nav-cta">ติดต่อ</a>
-      </div>
-    </nav>
-  </header>
+<header class="topbar">
+  <nav class="nav container">
+    <a class="logo" href="#top"><span class="logo-icon">N</span><span>NICHAPA<span class="pink">.</span></span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="เปิดเมนู" aria-expanded="false">☰</button>
+    <div class="nav-menu" id="navMenu">
+      <a href="#profile">ประวัติส่วนตัว</a><a href="#education">การศึกษา</a><a href="#strengths">ทักษะ</a><a href="#activities">กิจกรรม</a><a href="#certificates">เกียรติบัตร</a>
+    </div>
+    <a class="nav-contact" href="#contact">ติดต่อ</a>
+  </nav>
+</header>
 
-  <main>
-    <section class="hero wrap" id="home">
-      <div class="hero-copy reveal">
-        <p class="eyebrow"><span class="eyebrow-line"></span> MY E-PORTFOLIO · 2026</p>
-        <h1>สวัสดีค่ะ,<br>ฉันชื่อ <span class="accent">นิชาภา</span></h1>
-        <p class="hero-subtitle">นักเรียนชั้นมัธยมศึกษาปีที่ 6 <span class="dot-sep">•</span> โรงเรียนธัญรัตน์</p>
-        <p class="hero-description">ฉันสนใจการวิเคราะห์ตัวเลข การคำนวณ และการจัดการบัญชี เชื่อว่าข้อมูลที่ดีช่วยให้เรามองเห็นโอกาสและตัดสินใจได้อย่างมีเหตุผล</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#works">สำรวจผลงาน <span aria-hidden="true">↗</span></a>
-          <a class="text-link" href="#about">รู้จักฉันเพิ่มเติม <span aria-hidden="true">↓</span></a>
-        </div>
-        <div class="hero-note"><span class="note-star">✳</span><span>เป้าหมายการศึกษาต่อ<br><strong>คณะพาณิชยศาสตร์และการบัญชี</strong></span></div>
-      </div>
-      <div class="hero-visual reveal">
-        <div class="portrait-frame">
-          <img src="assets/profile.webp" alt="ภาพถ่ายของนิชาภา" class="portrait">
-          <div class="portrait-label"><span>STUDENT PORTFOLIO</span><strong>Curious mind.<br>Purposeful growth.</strong></div>
-        </div>
-        <div class="floating-stamp"><span>✳</span><small>LEARN<br> & GROW</small></div>
-        <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
-      </div>
-    </section>
+<main id="top">
+  <section class="hero container">
+    <div class="hero-text appear">
+      <div class="overline"><span></span> MY PORTFOLIO · 2026</div>
+      <h1>ตั้งใจเรียนรู้<br>พร้อมเติบโต<br><em>ไปสู่เป้าหมาย</em></h1>
+      <p class="hero-name">นางสาวนิชาภา จิตอารีรัตน์</p>
+      <p class="hero-school">นักเรียนชั้นมัธยมศึกษาปีที่ 6 · โรงเรียนธัญรัตน์</p>
+      <p class="hero-desc">สนใจด้านการวิเคราะห์ การคำนวณ และการจัดการบัญชี ชอบเรียนรู้สิ่งใหม่ ๆ และพัฒนาทักษะผ่านกิจกรรมทางวิชาการ</p>
+      <a class="primary-btn" href="#profile">สำรวจแฟ้มสะสมผลงาน <span>↗</span></a>
+      <div class="hero-foot">LEARN WITH PURPOSE <b>✳</b> GROW WITH CONFIDENCE</div>
+    </div>
+    <div class="hero-photo appear">
+      <div class="photo-back"></div>
+      <img src="assets/profile.webp" alt="ภาพโปรไฟล์ของนิชาภา">
+      <div class="photo-caption"><small>STUDENT PORTFOLIO</small><strong>Nichapa Jitareerat</strong></div>
+      <div class="round-seal">MY<br>JOURNEY<br><span>✳</span></div>
+    </div>
+  </section>
 
-    <section class="ticker" aria-label="คำสำคัญ">
-      <div class="ticker-track"><span>ANALYTICAL THINKING</span><i>✳</i><span>ACCOUNTING</span><i>✳</i><span>CONTINUOUS LEARNING</span><i>✳</i><span>PROBLEM SOLVING</span><i>✳</i><span>ANALYTICAL THINKING</span><i>✳</i><span>ACCOUNTING</span><i>✳</i></div>
-    </section>
+  <div class="ticker"><div class="container ticker-inner"><span>CURIOUS</span><i>✳</i><span>CREATIVE</span><i>✳</i><span>DETERMINED</span><i>✳</i><span>ACCOUNTING & BUSINESS</span></div></div>
 
-    <section class="section wrap about-section" id="about">
-      <div class="section-kicker reveal">01 / ABOUT ME</div>
-      <div class="section-grid">
-        <h2 class="section-title reveal">เรียนรู้ด้วย<br>ความตั้งใจ <span class="accent">เติบโตด้วย</span><br>เป้าหมาย</h2>
-        <div class="about-copy reveal">
-          <p class="lead">ฉันเป็นคนที่ชอบทำความเข้าใจว่า “ตัวเลขกำลังบอกอะไรเรา” และสนุกกับการจัดระเบียบข้อมูลให้เป็นระบบ</p>
-          <p>การเรียนรู้ด้านการวิเคราะห์ การคำนวณ และการจัดการบัญชี ทำให้ฉันอยากพัฒนาทั้งความละเอียดรอบคอบ ความคิดเป็นเหตุเป็นผล และทักษะการแก้ปัญหา เพื่อนำไปต่อยอดในระดับมหาวิทยาลัย</p>
-          <div class="info-line"><span>ชื่อ-นามสกุล</span><strong>นางสาวนิชาภา จิตอารีรัตน์</strong></div>
-          <div class="info-line"><span>ระดับการศึกษา</span><strong>มัธยมศึกษาปีที่ 6</strong></div>
-          <div class="info-line"><span>สถานศึกษา</span><strong>โรงเรียนธัญรัตน์</strong></div>
-          <div class="info-line"><span>เป้าหมาย</span><strong>จุฬาลงกรณ์มหาวิทยาลัย</strong></div>
-        </div>
+  <section class="section container" id="profile">
+    <div class="section-head appear"><span class="number">01</span><div><p class="eyebrow">GET TO KNOW ME</p><h2>ประวัติ<span>ส่วนตัว</span></h2></div></div>
+    <div class="profile-layout">
+      <div class="profile-quote appear"><span class="quote-mark">“</span><h3>ทุกความพยายาม<br>คือก้าวเล็ก ๆ<br>ที่พาเราเข้าใกล้<br>ความสำเร็จ</h3><span class="quote-star">✳</span></div>
+      <div class="profile-copy appear">
+        <p>ฉันเป็นนักเรียนชั้นมัธยมศึกษาปีที่ 6 โรงเรียนธัญรัตน์ มีความสนใจในเรื่องตัวเลข การคิดวิเคราะห์ และการจัดการข้อมูล โดยเฉพาะด้านบัญชีและธุรกิจ</p>
+        <p>จากการเข้าร่วมกิจกรรมและการแข่งขันทางวิชาการ ทำให้ได้ฝึกความรอบคอบ การแก้ปัญหา การบริหารเวลา และการทำงานร่วมกับผู้อื่น ซึ่งเป็นประสบการณ์ที่อยากนำไปพัฒนาต่อยอดในอนาคต</p>
+        <div class="chips"><span>คิดวิเคราะห์</span><span>คณิตศาสตร์</span><span>การบัญชี</span><span>ทำงานเป็นทีม</span></div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <section class="section education-section" id="education">
-      <div class="wrap">
-        <div class="section-kicker reveal">02 / EDUCATION</div>
-        <div class="section-heading-row reveal"><h2 class="section-title">เส้นทาง<span class="accent">การศึกษา</span></h2><p>ทุกประสบการณ์คือพื้นฐาน<br>ของการเติบโตในวันข้างหน้า</p></div>
-        <div class="education-card reveal">
-          <div class="edu-year">ปัจจุบัน</div>
-          <div class="edu-marker"><span></span></div>
-          <div class="edu-details"><p class="card-overline">HIGH SCHOOL</p><h3>โรงเรียนธัญรัตน์</h3><p>ระดับชั้นมัธยมศึกษาปีที่ 6</p><span class="edu-tag">กำลังศึกษา</span></div>
-          <div class="edu-decoration">06</div>
-        </div>
-        <p class="sample-note">หมายเหตุ: สามารถเพิ่มประวัติระดับประถมศึกษา มัธยมศึกษาตอนต้น และผลการเรียนจริงได้ในภายหลัง</p>
-      </div>
-    </section>
+  <section class="section soft-bg" id="education"><div class="container">
+    <div class="section-head appear"><span class="number">02</span><div><p class="eyebrow">EDUCATION</p><h2>ประวัติ<span>การศึกษา</span></h2></div></div>
+    <div class="education-panel appear"><div class="school-monogram">ธ.</div><div class="school-info"><p class="eyebrow">CURRENT EDUCATION</p><h3>โรงเรียนธัญรัตน์</h3><p>ระดับชั้นมัธยมศึกษาปีที่ 6</p><small>จังหวัดปทุมธานี</small></div><div class="school-year">2026 <span>ปัจจุบัน</span></div></div>
+    <p class="helper">สามารถเพิ่มประวัติการศึกษาระดับก่อนหน้าได้ภายหลัง</p>
+  </div></section>
 
-    <section class="section wrap skills-section" id="skills">
-      <div class="section-kicker reveal">03 / SKILLS & INTERESTS</div>
-      <div class="section-heading-row reveal"><h2 class="section-title">สิ่งที่ฉันสนใจ<br><span class="accent">และกำลังพัฒนา</span></h2><p>ทักษะที่อยากต่อยอด<br>สู่การเรียนรู้ในระดับมหาวิทยาลัย</p></div>
-      <div class="skill-grid">
-        <article class="skill-card reveal"><div class="skill-icon">∑</div><span class="card-overline">01 / INTEREST</span><h3>การคำนวณ</h3><p>สนุกกับการคิดอย่างเป็นขั้นตอน การคำนวณ และการหาคำตอบจากข้อมูล</p><div class="skill-bottom"><span>Numerical thinking</span><span>↗</span></div></article>
-        <article class="skill-card reveal"><div class="skill-icon">▤</div><span class="card-overline">02 / INTEREST</span><h3>การจัดการบัญชี</h3><p>สนใจการจัดหมวดหมู่ บันทึก และตรวจสอบข้อมูลทางการเงินอย่างเป็นระบบ</p><div class="skill-bottom"><span>Accounting</span><span>↗</span></div></article>
-        <article class="skill-card reveal"><div class="skill-icon">⌁</div><span class="card-overline">03 / INTEREST</span><h3>การวิเคราะห์</h3><p>ฝึกมองหาความเชื่อมโยง ตีความข้อมูล และใช้เหตุผลประกอบการตัดสินใจ</p><div class="skill-bottom"><span>Analytical thinking</span><span>↗</span></div></article>
-        <article class="skill-card skill-card-pink reveal"><div class="skill-icon">✳</div><span class="card-overline">04 / PERSONAL</span><h3>ความรับผิดชอบ</h3><p>ตั้งใจทำงานที่ได้รับมอบหมาย เปิดรับคำแนะนำ และพร้อมเรียนรู้สิ่งใหม่</p><div class="skill-bottom"><span>Growth mindset</span><span>↗</span></div></article>
-      </div>
-    </section>
+  <section class="section container" id="strengths">
+    <div class="section-head appear"><span class="number">03</span><div><p class="eyebrow">SKILLS & INTERESTS</p><h2>ทักษะและ<span>ความสนใจ</span></h2></div></div>
+    <div class="skill-list">
+      <article class="skill appear"><span>01</span><div><h3>การคิดวิเคราะห์</h3><p>พิจารณาข้อมูลอย่างเป็นระบบและหาแนวทางแก้ปัญหาอย่างมีเหตุผล</p></div><b>↗</b></article>
+      <article class="skill appear"><span>02</span><div><h3>การคำนวณ</h3><p>สนใจการใช้ตัวเลขและการฝึกทักษะทางคณิตศาสตร์</p></div><b>↗</b></article>
+      <article class="skill appear"><span>03</span><div><h3>การจัดการบัญชี</h3><p>สนใจการจัดระเบียบข้อมูล ความถูกต้อง และการบันทึกทางการเงิน</p></div><b>↗</b></article>
+      <article class="skill appear"><span>04</span><div><h3>การทำงานร่วมกับผู้อื่น</h3><p>แลกเปลี่ยนความคิดเห็น รับฟังผู้อื่น และร่วมกันแก้ปัญหา</p></div><b>↗</b></article>
+    </div>
+    <p class="helper">หมายเหตุ: คำอธิบายทักษะเป็นข้อความตั้งต้น ควรปรับให้ตรงกับความสามารถและประสบการณ์จริง</p>
+  </section>
 
-    <section class="section works-section" id="works">
-      <div class="wrap">
-        <div class="section-kicker reveal">04 / SELECTED WORKS</div>
-        <div class="section-heading-row reveal"><h2 class="section-title">ผลงาน<span class="accent">ที่ภาคภูมิใจ</span></h2><p>พื้นที่รวบรวมชิ้นงานและ<br>ประสบการณ์การเรียนรู้</p></div>
-        <div class="filter-row reveal" role="group" aria-label="กรองประเภทผลงาน">
-          <button class="filter-btn active" data-filter="all">ทั้งหมด</button><button class="filter-btn" data-filter="academic">วิชาการ</button><button class="filter-btn" data-filter="project">โครงงาน</button><button class="filter-btn" data-filter="activity">กิจกรรม</button>
-        </div>
-        <div class="work-grid" id="workGrid">
-          <article class="work-card reveal" data-category="academic"><div class="work-art art-one"><span class="art-label">DATA / 01</span><div class="art-chart"><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="art-caption">NUMBERS<br>IN CONTEXT</span></div><div class="work-meta"><span>วิชาการ · ข้อมูลตัวอย่าง</span><span>01</span></div><h3>แบบฝึกวิเคราะห์ข้อมูลและสถิติ</h3><p>ตัวอย่างการฝึกอ่านข้อมูล สรุปผล และนำเสนอข้อสังเกตจากชุดข้อมูล</p><span class="sample-label">ข้อมูลตัวอย่าง — แก้ไขเป็นผลงานจริง</span></article>
-          <article class="work-card reveal" data-category="project"><div class="work-art art-two"><span class="art-label">FINANCE / 02</span><div class="ledger"><b>INCOME</b><b>EXPENSE</b><b>BALANCE</b><hr><span>01,250</span><span>000,450</span><span>000,800</span></div><span class="art-caption">PLAN<br>WITH CARE</span></div><div class="work-meta"><span>โครงงาน · ข้อมูลตัวอย่าง</span><span>02</span></div><h3>สมุดบันทึกรายรับ–รายจ่าย</h3><p>ตัวอย่างการออกแบบตารางบันทึกรายการและสรุปยอดเพื่อฝึกวางแผนการเงิน</p><span class="sample-label">ข้อมูลตัวอย่าง — แก้ไขเป็นผลงานจริง</span></article>
-          <article class="work-card reveal" data-category="activity"><div class="work-art art-three"><span class="art-label">TEAMWORK / 03</span><div class="team-symbol">✳</div><span class="art-caption">IDEAS<br>TOGETHER</span></div><div class="work-meta"><span>กิจกรรม · ข้อมูลตัวอย่าง</span><span>03</span></div><h3>กิจกรรมทำงานร่วมกันเป็นทีม</h3><p>ตัวอย่างการสะท้อนทักษะการสื่อสาร แบ่งหน้าที่ และรับผิดชอบงานร่วมกัน</p><span class="sample-label">ข้อมูลตัวอย่าง — แก้ไขเป็นกิจกรรมจริง</span></article>
-        </div>
-        <p class="sample-note">ผลงานทั้งหมดในส่วนนี้เป็นตัวอย่างเพื่อแสดงรูปแบบเว็บไซต์ โปรดแทนที่ด้วยผลงานจริงก่อนนำไปยื่นสมัคร</p>
-      </div>
-    </section>
+  <section class="section dark-section" id="activities"><div class="container">
+    <div class="section-head light-head appear"><span class="number">04</span><div><p class="eyebrow">LEARNING BEYOND CLASSROOM</p><h2>กิจกรรมและ<span>ประสบการณ์</span></h2><p class="section-sub">ประสบการณ์ที่ช่วยฝึกทักษะและเปิดโอกาสให้ได้เรียนรู้</p></div></div>
+    <div class="activity-grid">
+      <article class="activity appear"><img src="assets/activity-exam.webp" alt="บรรยากาศการทำกิจกรรมทางวิชาการ" loading="lazy"><div><small>ACADEMIC EXPERIENCE</small><h3>กิจกรรมทางวิชาการ</h3><p>ฝึกสมาธิ ความรอบคอบ และการบริหารเวลา</p></div></article>
+      <article class="activity appear"><img src="assets/activity-team.webp" alt="การทำงานร่วมกับเพื่อน" loading="lazy"><div><small>TEAMWORK</small><h3>การเรียนรู้ร่วมกัน</h3><p>ฝึกการสื่อสารและแลกเปลี่ยนแนวคิดกับเพื่อน</p></div></article>
+      <article class="activity appear"><img src="assets/award-mathcamp.webp" alt="เกียรติบัตรกิจกรรม Math Day Camp" loading="lazy"><div><small>MATHEMATICS</small><h3>Math Day Camp</h3><p>เข้าร่วมกิจกรรม Math Day Camp ณ โรงเรียนธัญรัตน์</p></div></article>
+    </div>
+    <p class="helper on-dark">คำบรรยายกิจกรรมบางส่วนเป็นข้อความตัวอย่าง โปรดตรวจสอบก่อนเผยแพร่</p>
+  </div></section>
 
-    <section class="section wrap activities-section" id="activities">
-      <div class="section-kicker reveal">05 / ACTIVITIES & CERTIFICATES</div>
-      <div class="section-heading-row reveal"><h2 class="section-title">กิจกรรมและ<span class="accent">เกียรติบัตร</span></h2><p>บันทึกการมีส่วนร่วม<br>และการพัฒนาตนเอง</p></div>
-      <div class="activity-list">
-        <div class="activity-item reveal"><div class="activity-number">A / 01</div><div><h3>เข้าร่วมกิจกรรมพัฒนาทักษะการทำงานเป็นทีม</h3><p>กิจกรรมภายในสถานศึกษา · ตัวอย่าง</p></div><span class="activity-status">ตัวอย่าง</span></div>
-        <div class="activity-item reveal"><div class="activity-number">A / 02</div><div><h3>อบรมความรู้พื้นฐานด้านการเงิน</h3><p>การเรียนรู้นอกห้องเรียน · ตัวอย่าง</p></div><span class="activity-status">ตัวอย่าง</span></div>
-        <div class="activity-item reveal"><div class="activity-number">C / 01</div><div><h3>เกียรติบัตร / ใบรับรองการเข้าร่วม</h3><p>เพิ่มชื่อหลักสูตร หน่วยงาน และรูปเกียรติบัตรจริงในส่วนนี้</p></div><span class="activity-status">รอเพิ่มข้อมูล</span></div>
-      </div>
-      <p class="sample-note">รายการกิจกรรมและเกียรติบัตรข้างต้นเป็นข้อมูลตัวอย่าง ไม่ใช่การยืนยันว่าได้รับรางวัลหรือเข้าร่วมกิจกรรมดังกล่าวจริง</p>
-    </section>
+  <section class="section container" id="certificates">
+    <div class="section-head appear"><span class="number">05</span><div><p class="eyebrow">AWARDS & CERTIFICATES</p><h2>ผลงานและ<span>เกียรติบัตร</span></h2><p class="section-sub">คลิกที่ภาพเพื่อดูรายละเอียดให้ชัดเจนยิ่งขึ้น</p></div></div>
+    <div class="filters appear"><button class="selected" data-filter="all">ทั้งหมด</button><button data-filter="award">รางวัล</button><button data-filter="activity">กิจกรรม</button></div>
+    <div class="certificate-grid">
+      <article class="certificate appear" data-type="award"><button class="cert-image" data-src="assets/award-sudoku-67.webp" data-title="การแข่งขันซูโดกุ เกมถอดรหัสปริศนาตัวเลข"><img src="assets/award-sudoku-67.webp" alt="เกียรติบัตรการแข่งขันซูโดกุ" loading="lazy"><span>VIEW CERTIFICATE ↗</span></button><div class="cert-text"><small>COMPETITION · 2569</small><h3>การแข่งขันซูโดกุ</h3><p>ได้รับรางวัลอันดับที่ 67 รุ่นมัธยมศึกษาตอนปลาย</p></div></article>
+      <article class="certificate appear" data-type="award"><button class="cert-image" data-src="assets/award-lopburi.webp" data-title="Lopburi Logic Games 2026"><img src="assets/award-lopburi.webp" alt="เกียรติบัตร Lopburi Logic Games" loading="lazy"><span>VIEW CERTIFICATE ↗</span></button><div class="cert-text"><small>COMPETITION · 2569</small><h3>Lopburi Logic Games 2026</h3><p>รางวัลอันดับ 7 ระดับเหรียญทอง ประเภทซูโดกุ รุ่นมัธยมศึกษา</p></div></article>
+      <article class="certificate appear" data-type="award"><button class="cert-image" data-src="assets/award-zone.webp" data-title="การแข่งขันซูโดกุ ระดับเขตพื้นที่การศึกษา"><img src="assets/award-zone.webp" alt="เกียรติบัตรการแข่งขันซูโดกุระดับเขตพื้นที่" loading="lazy"><span>VIEW CERTIFICATE ↗</span></button><div class="cert-text"><small>COMPETITION · 2569</small><h3>การแข่งขันซูโดกุ ระดับเขตพื้นที่</h3><p>รางวัลระดับเหรียญทอง รองชนะเลิศอันดับ 2</p></div></article>
+      <article class="certificate appear" data-type="activity"><button class="cert-image" data-src="assets/award-mathcamp.webp" data-title="กิจกรรม Math Day Camp"><img src="assets/award-mathcamp.webp" alt="เกียรติบัตร Math Day Camp" loading="lazy"><span>VIEW CERTIFICATE ↗</span></button><div class="cert-text"><small>ACTIVITY · 21 JUNE 2569</small><h3>Math Day Camp</h3><p>เข้าร่วมกิจกรรม Math Day Camp ณ โรงเรียนธัญรัตน์</p></div></article>
+    </div>
+  </div></section>
 
-    <section class="closing-section" id="contact">
-      <div class="wrap closing-inner reveal">
-        <p class="eyebrow"><span class="eyebrow-line"></span> THE NEXT CHAPTER</p>
-        <h2>พร้อมเรียนรู้<br>และเติบโตไปอีก<span>ขั้น</span></h2>
-        <p>เป้าหมายของฉันคือการได้ศึกษาต่อในคณะพาณิชยศาสตร์และการบัญชี<br>จุฬาลงกรณ์มหาวิทยาลัย และพัฒนาความรู้ให้เป็นประโยชน์ในอนาคต</p>
-        <a class="button button-light" href="https://www.chula.ac.th/" target="_blank" rel="noopener">จุฬาลงกรณ์มหาวิทยาลัย <span>↗</span></a>
-        <div class="closing-flower">✳</div>
-      </div>
-    </section>
-  </main>
+  <section class="goal-section"><div class="container goal-inner appear"><p class="eyebrow">MY UNIVERSITY GOAL</p><span class="goal-star">✳</span><h2>ก้าวต่อไปของฉัน</h2><p>คณะพาณิชยศาสตร์และการบัญชี</p><h3>จุฬาลงกรณ์มหาวิทยาลัย</h3><div class="goal-rule"></div><small>มุ่งมั่นเรียนรู้ พัฒนาตัวเอง และก้าวไปสู่เป้าหมายที่ตั้งใจ</small></div></section>
 
-  <footer class="footer wrap"><a class="brand" href="#home"><span class="brand-mark">N</span><span>NICHAPA<span class="brand-dot">.</span></span></a><p>© <span id="year"></span> Nichapa Jitareerat · E-Portfolio</p><a href="#home" class="back-top">กลับขึ้นด้านบน ↑</a></footer>
-  <script src="script.js"></script>
-</body>
-</html>
+  <section class="section container contact-section" id="contact"><div class="contact-box appear"><div><p class="eyebrow">THANK YOU FOR VISITING</p><h2>ขอบคุณที่เข้ามา<br><span>เยี่ยมชม Portfolio</span></h2><p>นางสาวนิชาภา จิตอารีรัตน์ · โรงเรียนธัญรัตน์</p></div><div class="contact-placeholder">สามารถเพิ่มอีเมลหรือช่องทางติดต่อที่ต้องการเปิดเผยได้ที่นี่</div></div></section>
+</main>
+<footer><div class="container footer-inner"><a class="logo" href="#top"><span class="logo-icon">N</span><span>NICHAPA<span class="pink">.</span></span></a><small>© 2026 NICHAPA JITAREERAT · E-PORTFOLIO</small><a href="#top">BACK TO TOP ↑</a></div></footer>
+
+<div class="viewer" id="viewer" aria-hidden="true"><button id="viewerClose" aria-label="ปิด">×</button><figure><img id="viewerImg" src="" alt=""><figcaption id="viewerCaption"></figcaption></figure></div>
+<script src="script.js"></script>
+</body></html>
